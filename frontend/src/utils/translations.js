@@ -1,7 +1,7 @@
 export const TRANSLATIONS = {
   hi: {
     // General & Loading
-    loadingTitle: 'शाही विवाह निमंत्रण खुल रहा है...',
+    loadingTitle: 'विवाह निमंत्रण खुल रहा है...',
     ganeshNamah: '|| श्री गणेशाय नमः ||',
     notAccessible: 'यह निमंत्रण अभी उपलब्ध नहीं है।',
     adminAccess: 'एडमिन लॉगिन',
