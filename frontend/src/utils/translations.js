@@ -9,7 +9,7 @@ export const TRANSLATIONS = {
     blessingsQuickBtn: 'आशीर्वाद भेजें ❤️',
 
     // Opening Card
-    openingTitleDefault: 'शुभ विवाह निमंत्रण',
+    openingTitleDefault: 'Wedding Invitation',
     openingSubtitleDefault: 'श्री गणेशाय नमः',
     wedsWord: 'संग',
     openInvitationBtn: 'निमंत्रण खोलें',

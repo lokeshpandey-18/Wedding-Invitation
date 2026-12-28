@@ -17,7 +17,6 @@ export default function OpeningCard({
 
   const groomName = localizeText(invitation?.groom?.name || 'Amit', lang);
   const brideName = localizeText(invitation?.bride?.name || 'Anjani', lang);
-  const shloka = `${t.shreeAdinath} • ${t.shreeSundha}`;
   const openingSubtitle = t.openingSubtitleDefault;
 
   const handleOpenClick = () => {
@@ -59,13 +58,6 @@ export default function OpeningCard({
           >
             || {openingSubtitle} ||
           </h2>
-
-          <p
-            className="text-xs sm:text-sm font-cormorant italic max-w-xs sm:max-w-sm mx-auto mt-2 leading-relaxed opacity-90 px-2"
-            style={{ color: theme.textDark }}
-          >
-            {shloka}
-          </p>
         </div>
 
         <MandalaDivider color={theme.secondary} className="my-4" />

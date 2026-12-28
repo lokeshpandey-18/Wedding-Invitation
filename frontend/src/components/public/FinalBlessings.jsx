@@ -16,8 +16,8 @@ export default function FinalBlessings({ invitation, theme, t, lang = 'hi' }) {
   const publicUrl = window.location.href;
   const whatsappShareText = encodeURIComponent(
     lang === 'hi'
-      ? `🙏 *|| श्री गणेशाय नमः ||* 🙏\n\n*शाही हिंदू विवाह आमंत्रण*\n\nविघ्नहर्ता श्री गणेश जी की कृपा से *${groomName} एवं ${brideName}* के पावन विवाह समारोह (${weddingDateStr}) में आप सपरिवार सादर आमंत्रित हैं।\n\nडिजिटल विवाह निमंत्रण पत्र देखने हेतु लिंक खोलें:\n${publicUrl}\n\n_|| शुभम् भवतु ||_`
-      : `🙏 *Royal Hindu Wedding Invitation* 🙏\n\nWith the divine blessings of Lord Ganesha, we cordially invite you to celebrate the holy wedding ceremony of *${groomName} & ${brideName}* on *${weddingDateStr}*.\n\nPlease open our digital royal wedding invitation card:\n${publicUrl}\n\n_|| श्री गणेशाय नमः ||_`
+      ? `🙏 *|| श्री गणेशाय नमः ||* 🙏\n\n*विवाह आमंत्रण*\n\nविघ्नहर्ता श्री गणेश जी की कृपा से *${groomName} एवं ${brideName}* के पावन विवाह समारोह (${weddingDateStr}) में आप सपरिवार सादर आमंत्रित हैं।\n\nडिजिटल विवाह निमंत्रण पत्र देखने हेतु लिंक खोलें:\n${publicUrl}\n\n_|| शुभम् भवतु ||_`
+      : `🙏 *Wedding Invitation* 🙏\n\nWith the divine blessings of Lord Ganesha, we cordially invite you to celebrate the holy wedding ceremony of *${groomName} & ${brideName}* on *${weddingDateStr}*.\n\nPlease open our digital wedding invitation card:\n${publicUrl}\n\n_|| श्री गणेशाय नमः ||_`
   );
 
   const handleCopyLink = () => {
