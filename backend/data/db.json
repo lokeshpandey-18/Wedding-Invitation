@@ -1,0 +1,189 @@
+{
+  "admins": [
+    {
+      "_id": "admin_1795528014898",
+      "name": "Royal Wedding Administrator",
+      "email": "admin@royalwedding.com",
+      "password": "$2a$10$DyveLyCUTqx.8Xs9ARYofuY49KOIKUBxgjnCjtGa46bH27OwjTMTm",
+      "role": "superadmin",
+      "createdAt": "2026-11-24T13:46:54.898Z"
+    }
+  ],
+  "invitations": [
+    {
+      "_id": "6b2fa40faf469ffba66bbbc6",
+      "slug": "amit-weds-anjani",
+      "status": "published",
+      "blessingCount": 11,
+      "bride": {
+        "name": "Anjani",
+        "nickname": "",
+        "photo": "/images/bride-enhanced.jpg",
+        "photoFrame": {
+          "x": 50,
+          "y": 15,
+          "zoom": 1
+        },
+        "intro": "D/o. Guddi Devi & Late Munna Lal.",
+        "father": "Late Munna Lal",
+        "mother": "Guddi Devi",
+        "grandfather": "",
+        "grandmother": ""
+      },
+      "groom": {
+        "name": "Amit",
+        "nickname": "",
+        "photo": "/images/groom-enhanced.jpg",
+        "photoFrame": {
+          "x": 50,
+          "y": 15,
+          "zoom": 1
+        },
+        "intro": "S/o. Usha Devi & Late Radhey Shyam.",
+        "father": "Late Radhey Shyam",
+        "mother": "Usha Devi",
+        "grandfather": "",
+        "grandmother": ""
+      },
+      "weddingDetails": {
+        "date": "2027-01-28",
+        "time": "Thursday • Wedding Ceremony",
+        "muhurat": "Auspicious Wedding Muhurat",
+        "pheraTime": "",
+        "venueName": "Nector Marriage Hall",
+        "venueAddress": "Belwa Dari",
+        "city": "Basti",
+        "state": "Uttar Pradesh",
+        "googleMapsUrl": "https://maps.google.com/?q=Nector+Marriage+Hall+Belwa+Dari+Basti+Uttar+Pradesh",
+        "contactNumber": "+918449197755",
+        "whatsappNumber": "+918077863627",
+        "contacts": [
+          {
+            "name": "परिवार संपर्क सूत्र",
+            "relation": "सम्पर्क विवरण",
+            "phone": "+918449197755"
+          },
+          {
+            "name": "परिवार संपर्क सूत्र",
+            "relation": "सम्पर्क विवरण",
+            "phone": "+918077863627"
+          }
+        ],
+        "invitationMessage": "परमपिता परमेश्वर एवं श्री आदिनाथ जी व श्री सुंधा माता जी की असीम कृपा से चि० अमित एवं आयु० अंजनि के पावन विवाह के मंगल अवसर पर आप सपरिवार पधारने हेतु सादर आमंत्रित हैं।",
+        "familyBlessingMessage": "आपका स्नेहमय आगमन एवं शुभाशीर्वाद हमारे इस पावन उत्सव की शोभा बढ़ाएगा।",
+        "ganeshVandana": "|| Shree Adinathay Namah || • || Shree Sundha Matay Namah ||",
+        "tithi": "",
+        "nakshatra": "",
+        "religiousBlessing": "|| श्री गणेशाय नमः ||"
+      },
+      "familyMembers": [
+        "श्रीमती उषा देवी (माता)",
+        "स्व. राधे श्याम (पिता)",
+        "श्री रामलाल, श्री ग्यांदास",
+        "श्री धर्मेन्द्र, श्री मिथलेश",
+        "आशिष, पियुष",
+        "एवं समस्त परिवार और मित्रगन"
+      ],
+      "events": [
+        {
+          "id": "evt_1",
+          "title": "Ganesh Puja & Haldi",
+          "date": "2027-01-27",
+          "time": "7:00 am Onwards",
+          "venue": "Malitola, Gandhi Nagar",
+          "address": "Basti, Uttar Pradesh",
+          "description": "विघ्नहर्ता श्री गणेश जी का पूजन एवं मंगल हल्दी उत्सव।",
+          "iconType": "ganesha",
+          "order": 1
+        },
+        {
+          "id": "evt_2",
+          "title": "Mehndi",
+          "date": "2027-01-27",
+          "time": "8:00 P.M Onwards",
+          "venue": "Malitola, Gandhi Nagar",
+          "address": "Basti, Uttar Pradesh",
+          "description": "शगुन की मेंहदी एवं मधुर लोकगीत।",
+          "iconType": "kalash",
+          "order": 2
+        },
+        {
+          "id": "evt_3",
+          "title": "Wedding",
+          "date": "2027-01-28",
+          "time": "Thursday • Auspicious Ceremony",
+          "venue": "Nector Marriage Hall",
+          "address": "Belwa Dari, Basti, Uttar Pradesh",
+          "description": "पाणिग्रहण संस्कार, वरमाला एवं सात फेरे।",
+          "iconType": "fire",
+          "order": 3
+        }
+      ],
+      "gallery": [],
+      "heroImage": "/images/couple-enhanced.jpg",
+      "couplePhoto": "/images/couple-enhanced.jpg",
+      "couplePhotoFrame": {
+        "x": 50,
+        "y": 15,
+        "zoom": 1
+      },
+      "themeSettings": {
+        "themeId": "royal-maroon",
+        "language": "hi",
+        "primaryColor": "#681C2D",
+        "secondaryColor": "#C5A15B",
+        "accentColor": "#FFF9EF",
+        "fontHeading": "Cinzel",
+        "fontBody": "Poppins",
+        "fontDecorative": "Great Vibes",
+        "enableOpeningScreen": true,
+        "enableBackgroundMusic": true,
+        "enablePetalAnimation": true,
+        "musicUrl": "/audio/wedding-song.mp3",
+        "playlist": [
+          {
+            "id": "royal-wedding-song",
+            "title": "शाही विवाह गीत (मुख्य गीत)",
+            "subtitle": "♪ शुभ विवाह मंगल गीत ♪",
+            "url": "/audio/wedding-song.mp3"
+          },
+          {
+            "id": "sukhkarta-dukhharta",
+            "title": "सुखकर्ता दुखहर्ता (गणेश आरती)",
+            "subtitle": "♪ सुखकर्ता दुखहर्ता वार्ता विघ्नाची ♪",
+            "url": "/audio/sukhkarta-dukhharta-aarti.mp3"
+          }
+        ],
+        "openingTitle": "Wedding of Amit & Anjani",
+        "shloka": "|| Shree Adinathay Namah || • || Shree Sundha Matay Namah ||",
+        "openingSubtitle": "Shree Ganeshaya Namah"
+      },
+      "createdAt": "2026-12-26T11:25:03.538Z",
+      "updatedAt": "2026-12-26T11:25:03.538Z",
+      "__v": 0
+    }
+  ],
+  "rsvps": [],
+  "blessings": [
+    {
+      "_id": "bls_seed_1",
+      "invitationId": "inv_1795528014916_z208e",
+      "invitationSlug": "rahul-weds-priya",
+      "guestName": "श्री अनिल एवं श्रीमती सुनीता कपूर",
+      "relationOrCity": "जयपुर",
+      "blessingTag": "सदा सुखी भवः",
+      "message": "दोनों परिवारों को हार्दिक बधाई! ईश्वर से प्रार्थना है कि नवदंपति का जीवन सदा प्रेम, सुख और समृद्धि से भरा रहे।",
+      "createdAt": "2026-12-08T10:30:00.000Z"
+    },
+    {
+      "_id": "bls_seed_2",
+      "invitationId": "inv_1795528014916_z208e",
+      "invitationSlug": "rahul-weds-priya",
+      "guestName": "श्री राजीव सिंघानिया",
+      "relationOrCity": "उदयपुर",
+      "blessingTag": "श्री गणेश कृपा सदैव बनी रहे",
+      "message": "शुभ विवाह! विघ्नहर्ता श्री गणेश जी राहुल और प्रिया के पावन दांपत्य जीवन में सदा खुशियां बरसाएं।",
+      "createdAt": "2026-12-08T14:15:00.000Z"
+    }
+  ]
+}

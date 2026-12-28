@@ -1,0 +1,22 @@
+{
+  "name": "royal-hindu-wedding-invitation-system",
+  "version": "1.0.0",
+  "description": "Royal Hindu Wedding Invitation Website with Admin Dashboard",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "server": "node --watch backend/src/server.js",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "hindu-wedding",
+    "wedding-invitation",
+    "royal-wedding",
+    "admin-dashboard",
+    "rsvp",
+    "react",
+    "node"
+  ],
+  "author": "Google Antigravity",
+  "license": "MIT"
+}
