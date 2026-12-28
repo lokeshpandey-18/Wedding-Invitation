@@ -57,10 +57,16 @@ export default function HeroSection({ invitation, theme, t, lang = 'hi' }) {
           {t.weddingOf}
         </p>
 
-        <h1 className="mt-1 text-4xl sm:text-5xl md:text-6xl font-playfair font-bold tracking-tight leading-tight">
+        <h1 className="mt-1 text-3xl sm:text-5xl md:text-6xl font-playfair font-bold tracking-tight leading-tight">
           <span style={{ color: theme.primary }}>{groomName}</span>
-          <span className="inline-block mx-3 text-3xl sm:text-4xl font-greatvibes text-gold font-normal">
-            &amp;
+          <span
+            className={`inline-block mx-2 sm:mx-3 text-gold ${
+              lang === 'hi'
+                ? 'text-2xl sm:text-4xl font-devanagari font-semibold'
+                : 'text-3xl sm:text-5xl font-greatvibes font-normal'
+            }`}
+          >
+            {t.wedsWord}
           </span>
           <span style={{ color: theme.primary }}>{brideName}</span>
         </h1>

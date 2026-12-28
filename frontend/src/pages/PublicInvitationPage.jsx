@@ -7,6 +7,7 @@ import { TRANSLATIONS } from '../utils/translations';
 import OpeningCard from '../components/public/OpeningCard';
 import HeroSection from '../components/public/HeroSection';
 import BrideGroomIntro from '../components/public/BrideGroomIntro';
+import CountdownTimer from '../components/public/CountdownTimer';
 import OrderOfEvents from '../components/public/OrderOfEvents';
 import ContactSection from '../components/public/ContactSection';
 import FinalBlessings from '../components/public/FinalBlessings';
@@ -182,7 +183,10 @@ export default function PublicInvitationPage() {
         {/* 2. Bride & Groom Details with Face-First Framing */}
         <BrideGroomIntro invitation={invitation} theme={theme} t={t} lang={lang} />
 
-        {/* 3. Order of Events (3 Ceremonies) + Wedding Location */}
+        {/* 3. Live Wedding Countdown Timer */}
+        <CountdownTimer invitation={invitation} theme={theme} t={t} lang={lang} />
+
+        {/* 4. Order of Events (3 Ceremonies) + Wedding Location */}
         <OrderOfEvents invitation={invitation} theme={theme} t={t} lang={lang} />
 
         {/* 4. Family Members & Contact Details */}

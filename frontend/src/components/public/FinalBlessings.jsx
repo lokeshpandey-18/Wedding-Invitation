@@ -49,7 +49,11 @@ export default function FinalBlessings({ invitation, theme, t, lang = 'hi' }) {
             {t.warmRegards}
           </p>
           <p className="text-lg font-playfair font-bold text-maroon" style={{ color: theme.primary }}>
-            {groomName} &amp; {brideName}
+            {groomName}{' '}
+            <span className={lang === 'hi' ? 'font-devanagari text-gold mx-1' : 'font-greatvibes text-gold mx-1.5 text-xl font-normal'}>
+              {t.wedsWord}
+            </span>{' '}
+            {brideName}
           </p>
           <p className="text-xs font-poppins text-brown/75">
             {t.bothFamilies}

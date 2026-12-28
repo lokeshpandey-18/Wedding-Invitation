@@ -56,6 +56,17 @@ export const TRANSLATIONS = {
     grandsonOf: 'सुपौत्र:',
     granddaughterOf: 'सुपौत्री:',
 
+    // Wedding Countdown Timer
+    countdownEyebrow: 'शुभ घड़ी की प्रतीक्षा',
+    countdownTitle: 'शुभ विवाह में शेष समय',
+    auspiciousDayArrived: '✨ शुभ विवाह की पावन घड़ी आ गई है! ✨',
+    countdownVedic: '|| सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके ||',
+    days: 'दिन',
+    hours: 'घंटे',
+    minutes: 'मिनट',
+    seconds: 'सेकंड',
+    awaitingBlessings: 'आपके स्नेहमय आगमन एवं शुभाशीर्वाद की प्रतीक्षा में',
+
     // Order of Events & Wedding Location
     sacredCelebrationsEyebrow: 'मांगलिक कार्यक्रम',
     orderOfEventsTitle: 'कार्यक्रम विवरण',
@@ -142,6 +153,16 @@ export const TRANSLATIONS = {
     grandsonOf: 'Grandson of',
     granddaughterOf: 'Granddaughter of',
 
+    countdownEyebrow: 'Wedding Countdown',
+    countdownTitle: 'Counting Down to Sacred Matrimony',
+    auspiciousDayArrived: '✨ The Auspicious Day Has Arrived! ✨',
+    countdownVedic: '|| Sarvamangala Mangalye Shive Sarvartha Sadhike ||',
+    days: 'Days',
+    hours: 'Hours',
+    minutes: 'Minutes',
+    seconds: 'Seconds',
+    awaitingBlessings: 'Awaiting your gracious presence and heartfelt blessings',
+
     sacredCelebrationsEyebrow: 'Sacred Celebrations',
     orderOfEventsTitle: 'Order of Events',
     venueLabel: 'Venue:',
@@ -214,7 +235,7 @@ const BILINGUAL_TEXT_MAP = [
   },
   { en: 'Smt. Usha Devi (Mother)', hi: 'श्रीमती उषा देवी (माता)' },
   { en: 'Late Radhey Shyam (Father)', hi: 'स्व. राधे श्याम (पिता)' },
-  { en: 'Shri Ramlal, Shri Gyandas', hi: 'श्री रामलाल, श्री ग्यांदास' },
+  { en: 'Shri Ramlal, Shri Gyandas', hi: 'श्री रामलाल, श्री ज्ञानदास' },
   { en: 'Shri Dharmendra, Shri Mithlesh', hi: 'श्री धर्मेन्द्र, श्री मिथलेश' },
   { en: 'Ashish, Piyush', hi: 'आशिष, पियुष' },
   { en: 'And All Family Members & Friends', hi: 'एवं समस्त परिवार और मित्रगन' },
