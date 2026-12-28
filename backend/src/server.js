@@ -76,29 +76,40 @@ app.get('/api/health', (req, res) => {
   });
 });
 
-// Serve Frontend in Production if built
+// Serve compiled Frontend (prefer backend/public for Vercel & production, fallback to frontend/dist)
+const backendPublic = path.join(__dirname, '../public');
 const frontendDist = path.join(__dirname, '../../frontend/dist');
 const fs = require('fs');
-if (fs.existsSync(frontendDist)) {
-  app.use(express.static(frontendDist, {
-    maxAge: '7d',
-    etag: true,
-    setHeaders: (res, filePath) => {
-      if (filePath.endsWith('.html')) {
-        res.setHeader('Cache-Control', 'no-cache');
-      } else if (filePath.includes(`${path.sep}assets${path.sep}`)) {
-        res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-      } else if (/\.(webp|jpg|jpeg|png|svg|woff2)$/i.test(filePath)) {
-        res.setHeader('Cache-Control', 'public, max-age=604800');
-      }
+const staticCacheOpts = {
+  maxAge: '7d',
+  etag: true,
+  setHeaders: (res, filePath) => {
+    if (filePath.endsWith('.html')) {
+      res.setHeader('Cache-Control', 'no-cache');
+    } else if (filePath.includes(`${path.sep}assets${path.sep}`)) {
+      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+    } else if (/\.(webp|jpg|jpeg|png|svg|woff2)$/i.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=604800');
     }
-  }));
+  }
+};
+
+if (fs.existsSync(backendPublic)) {
+  app.use(express.static(path.join(__dirname, '../public'), staticCacheOpts));
   app.get('*', (req, res, next) => {
-    // If request is for an API route or file, pass through
     if (req.path.startsWith('/api/') || req.path.startsWith('/uploads/') || req.path.startsWith('/audio/')) {
       return next();
     }
-    res.sendFile(path.join(frontendDist, 'index.html'));
+    res.sendFile(path.join(__dirname, '../public/index.html'));
+  });
+  console.log('✓ Serving compiled frontend from:', backendPublic);
+} else if (fs.existsSync(frontendDist)) {
+  app.use(express.static(path.join(__dirname, '../../frontend/dist'), staticCacheOpts));
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api/') || req.path.startsWith('/uploads/') || req.path.startsWith('/audio/')) {
+      return next();
+    }
+    res.sendFile(path.join(__dirname, '../../frontend/dist/index.html'));
   });
   console.log('✓ Serving compiled frontend from:', frontendDist);
 }
