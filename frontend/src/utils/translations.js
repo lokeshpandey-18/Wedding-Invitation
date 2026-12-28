@@ -13,7 +13,7 @@ export const TRANSLATIONS = {
     openingSubtitleDefault: 'श्री गणेशाय नमः',
     wedsWord: 'संग',
     openInvitationBtn: 'निमंत्रण खोलें',
-    openHint: 'निमंत्रण पत्र खोलने एवं मंगल गीत सुनने हेतु यहाँ दबाएँ',
+    openHint: 'निमंत्रण पत्र खोलने हेतु यहाँ दबाएँ',
 
     // Invocations & Hero Section
     shreeGaneshayNamah: '|| श्री गणेशाय नमः ||',
