@@ -36,6 +36,25 @@ app.use(express.urlencoded({ extended: true, limit: '20mb' }));
 app.use('/uploads', express.static(path.join(__dirname, '../uploads'), { maxAge: '7d', etag: true }));
 app.use('/audio', express.static(path.join(__dirname, '../audio'), { maxAge: '7d', etag: true }));
 
+// Ensure DB connection is initialized before handling any API/SSR request (important for Vercel serverless cold starts)
+let initPromise = null;
+function ensureInitialized() {
+  if (!initPromise) {
+    initPromise = (async () => {
+      await connectDB();
+      await seedDatabase();
+    })().catch((error) => {
+      console.error('Database initialization warning:', error);
+    });
+  }
+  return initPromise;
+}
+
+app.use(async (req, res, next) => {
+  await ensureInitialized();
+  next();
+});
+
 // Dynamic server-rendered Social Preview for WhatsApp / Web Crawlers on / and /invite/:slug
 app.get('/', publicController.renderSocialPreview);
 app.get('/invite/:slug', publicController.renderSocialPreview);
@@ -84,23 +103,22 @@ if (fs.existsSync(frontendDist)) {
   console.log('✓ Serving compiled frontend from:', frontendDist);
 }
 
-// Start Server
-async function startServer() {
-  try {
-    await connectDB();
-    await seedDatabase();
-
-    app.listen(PORT, () => {
-      console.log(`=======================================================`);
-      console.log(` Royal Hindu Wedding Invitation Backend Running!`);
-      console.log(` Server URL: http://localhost:${PORT}`);
-      console.log(` API Health: http://localhost:${PORT}/api/health`);
-      console.log(`=======================================================`);
+// Start local HTTP server when executed directly; export Express app for Vercel serverless
+if (require.main === module) {
+  ensureInitialized()
+    .then(() => {
+      app.listen(PORT, () => {
+        console.log(`=======================================================`);
+        console.log(` Royal Hindu Wedding Invitation Backend Running!`);
+        console.log(` Server URL: http://localhost:${PORT}`);
+        console.log(` API Health: http://localhost:${PORT}/api/health`);
+        console.log(`=======================================================`);
+      });
+    })
+    .catch((error) => {
+      console.error('Fatal error starting server:', error);
+      process.exit(1);
     });
-  } catch (error) {
-    console.error('Fatal error starting server:', error);
-    process.exit(1);
-  }
 }
 
-startServer();
+module.exports = app;
